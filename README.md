@@ -1,10 +1,15 @@
 # Minecraft World Studio
 
-A local creative building lab for Minecraft Java 26.3. The player builds in Axiom and talks to Codex through a project-scoped MCPFabric connection. Studio can generate and revise towers and curved bridges, protect manual edits, and export designs to WorldEdit. The lab also includes five stone texture samples, a collaborative gate fixture and timed editing trials.
+**Build in Minecraft by showing Studio the spot and telling it what you want.** Mark two riverbanks and ask for a curved stone bridge, or point at a tower and ask for a taller roof. Keep working in Axiom while Studio handles the parts you want help with.
 
 ![Stone watchtower with a stepped copper roof above a winding hillside road in WorldStudioLab](screenshots/hillside-watchtower-and-road.png)
 
-For project direction, start with the [product vision](docs/product-vision.md), [current milestone](docs/current-milestone.md) and [roadmap](docs/roadmap.md). Implementation context lives in the [architecture](docs/architecture.md), [decisions](docs/decisions.md), [known limitations](docs/known-limitations.md) and [test procedures](docs/testing.md).
+- **Design on the real site.** Give Studio named markers, your current view, or the build you are looking at so it can place and revise supported structures in context.
+- **Make several passes.** Try quieter stonework, weathering near the waterline, or a higher arch. Studio remembers the design direction for its builds.
+- **Keep control of the world.** Preview an edit with particles, use checked undo, and protect hand-placed work when revising a Studio build.
+- **Keep building with familiar tools.** Use Axiom alongside Studio and export finished designs to WorldEdit.
+
+World Studio is a local creative lab for **Minecraft Java 26.3 on Fabric**. It connects Minecraft to Codex through MCPFabric. [Installation guide](docs/installation.md) · [Build gallery](screenshots/)
 
 ## Open the lab
 
@@ -52,6 +57,8 @@ The first command checks the registration. The second starts a fresh local Codex
 Private runtime files, world backups, tokens, SQLite data and downloaded binaries live in the ignored `local/` directory. The project-specific `.codex/config.toml` is generated locally. The installer preserves other entries and stops on a conflicting registration. The stock server comes from the [pinned MCPFabric release](https://github.com/denfry/mcpfabric/releases/tag/v0.10.0).
 
 ## Results
+
+For project direction, see the [product vision](docs/product-vision.md), [current milestone](docs/current-milestone.md), and [roadmap](docs/roadmap.md). For implementation details, see the [architecture](docs/architecture.md), [decisions](docs/decisions.md), [known limitations](docs/known-limitations.md), and [test procedures](docs/testing.md).
 
 | Question | Evidence |
 | --- | --- |
