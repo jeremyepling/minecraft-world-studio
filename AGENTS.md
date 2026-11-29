@@ -1,5 +1,7 @@
 # Working in Minecraft World Studio
 
+When this checkout is part of Jeremy's local Minecraft workspace, also read `C:\code\minecraft\AGENTS.md` for shared worktree, testing and publishing rules.
+
 Read the [product vision](docs/product-vision.md) for the long-term direction and the [current milestone](docs/current-milestone.md) for active scope and acceptance. Keep the vision stable. When implementation changes, update the milestone, [technical decisions](docs/decisions.md), [known limitations](docs/known-limitations.md) and [testing procedures](docs/testing.md) where affected.
 
 Use the [architecture](docs/architecture.md) and [roadmap](docs/roadmap.md) to distinguish work needed now, next-milestone requirements, long-term compatibility needs and speculative ideas. Document a decision's tradeoff when it diverges from the vision. Keep agent and speech credentials outside Minecraft, store world knowledge independently of provider sessions, and distinguish agent-facing tools, deterministic algorithms and artistic skills.
