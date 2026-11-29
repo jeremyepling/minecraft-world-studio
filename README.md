@@ -45,6 +45,14 @@ Start with `agent_brief` and `get_self`. Check for `sp:WorldStudioLab`, the Over
 
 Use `send_chat` with the normal WorldEdit command text when the edit should use the player's clipboard, selection or history. For an AI-owned WorldEdit session, the console route worked after an explicit world override. [Exact commands and readback](docs/console-worldedit.json) Check block states afterward. For the gallery fixtures start in their empty reserved plots on a fresh save. Several intentionally reject a second run over the completed build.
 
+## Agent skills for World Studio
+
+Read the [World Studio agent guide](AGENTS.md) for the project-scoped Minecraft bridge, live-world checks, and fixture rules. The Studio listener and launcher use the project workflows described in the [installation guide](docs/installation.md). Shared development guidance comes from the [Minecraft workspace setup](https://github.com/jeremyepling/minecraft-workspace/blob/main/README.md).
+
+- Use [artistic building](skills/minecraft-artistic-building/SKILL.md) to design, critique, or revise builds using saved art direction, site constraints, and block palettes.
+- Use [weathering](skills/minecraft-weathering/SKILL.md) to age surfaces with site-aware material and color changes.
+- Use [cast shadows](skills/minecraft-cast-shadows/SKILL.md) to shade nearby geometry from a player-selected light position.
+
 ## Connect and recover
 
 ```powershell
