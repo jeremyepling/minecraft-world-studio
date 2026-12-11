@@ -27,7 +27,7 @@ $null = [IO.Directory]::CreateDirectory($stateDir)
 $stamp = Get-Date -Format 'yyyyMMdd-HHmmss-ffff'
 $stdout = Join-Path $stateDir "listener-$stamp.log"
 $stderr = Join-Path $stateDir "listener-$stamp.err"
-$process = Start-Process -FilePath $node -ArgumentList ('--experimental-strip-types "' + $listener + '"') -WorkingDirectory $root -WindowStyle Hidden -PassThru -RedirectStandardOutput $stdout -RedirectStandardError $stderr
+$process = Start-Process -FilePath $node -ArgumentList ('--experimental-strip-types "' + $listener + '"') -WorkingDirectory $root -NoNewWindow -PassThru -RedirectStandardOutput $stdout -RedirectStandardError $stderr
 for ($i=0; $i -lt 35; $i++) {
     if ($process.HasExited) {
         $detail = Get-Content -LiteralPath $stderr -Raw
